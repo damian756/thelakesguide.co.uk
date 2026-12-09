@@ -60,7 +60,8 @@ export async function POST(req: NextRequest) {
     const device = getDevice(ua);
     const referrerDomain = extractReferrerDomain(referrer ?? null);
 
-    prisma.pageView
+    // Awaited: a write left running on its own is dropped when the function stops (9 Dec 2026).
+    await prisma.pageView
       .create({
         data: {
           path: path.slice(0, 500),

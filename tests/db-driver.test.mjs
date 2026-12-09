@@ -63,3 +63,31 @@ test("nothing else builds Neon's own driver", () => {
   }
   assert.deepEqual(hits, []);
 });
+
+test("no database write is left running on its own in a route", () => {
+  // A write started and not awaited is dropped when the function stops; over our database server's TCP pool that
+  // happens before it is sent (9 Dec 2026: listing views and outbound clicks). Await it, or hand it to after().
+  const hits = [];
+  const visit = (dir) => {
+    if (!existsSync(join(ROOT, dir))) return;
+    for (const name of readdirSync(join(ROOT, dir))) {
+      const p = join(dir, name);
+      if (statSync(join(ROOT, p)).isDirectory()) visit(p);
+      else if (/\.tsx?$/.test(name)) {
+        const rel = relative(ROOT, join(ROOT, p)).split(sep).join("/");
+        const lines = read(rel).replace(/\r\n/g, "\n").split("\n");
+        lines.forEach((line, i) => {
+          if (!/^\s*prisma\.[A-Za-z]+/.test(line)) return;
+          // The line before, comments skipped: inside an array or a call, after =, => or await, it is not on its own.
+          const prev = lines.slice(0, i).reverse().find((l) => l.trim() && !/^\s*\/\//.test(l)) ?? "";
+          if (/[[(,=]\s*$|=>\s*$|\b(await|return)\s*$/.test(prev)) return;
+          let stmt = "";
+          for (let j = i; j < lines.length && !stmt.includes(";"); j++) stmt += lines[j];
+          if (/\.(create|update|upsert|delete|createMany|updateMany|deleteMany)\(/.test(stmt)) hits.push(`${rel}:${i + 1}`);
+        });
+      }
+    }
+  };
+  visit("app");
+  assert.deepEqual(hits, []);
+});
