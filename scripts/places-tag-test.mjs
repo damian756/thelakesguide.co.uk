@@ -9,10 +9,10 @@ const dotenv = require("dotenv");
 dotenv.config({ path: ".env.local" });
 
 import { PrismaClient } from "@prisma/client";
-import { PrismaNeon } from "@prisma/adapter-neon";
+import { prismaAdapter } from "./prisma-adapter.mjs";
 
 const API_KEY = process.env.GOOGLE_PLACES_API_KEY;
-const adapter = new PrismaNeon({ connectionString: process.env.DATABASE_URL });
+const adapter = prismaAdapter(process.env.DATABASE_URL);
 const prisma = new PrismaClient({ adapter });
 
 // Fetch restaurants specifically — more likely to have food/drink attributes

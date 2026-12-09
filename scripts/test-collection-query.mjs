@@ -5,9 +5,9 @@ dotenv.config({ path: ".env.local" });
 dotenv.config();
 
 import { PrismaClient } from "@prisma/client";
-import { PrismaNeon } from "@prisma/adapter-neon";
+import { prismaAdapter } from "./prisma-adapter.mjs";
 
-const adapter = new PrismaNeon({ connectionString: process.env.DATABASE_URL });
+const adapter = prismaAdapter(process.env.DATABASE_URL);
 const prisma = new PrismaClient({ adapter });
 
 const testCases = [

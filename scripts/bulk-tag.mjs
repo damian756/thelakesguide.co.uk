@@ -11,12 +11,12 @@ dotenv.config({ path: ".env.local" });
 dotenv.config();
 
 import { PrismaClient } from "@prisma/client";
-import { PrismaNeon } from "@prisma/adapter-neon";
+import { prismaAdapter } from "./prisma-adapter.mjs";
 
 const connectionString = process.env.DATABASE_URL;
 if (!connectionString) { console.error("DATABASE_URL not set"); process.exit(1); }
 
-const adapter = new PrismaNeon({ connectionString });
+const adapter = prismaAdapter(connectionString);
 const prisma = new PrismaClient({ adapter });
 
 // ── Tagging rules ──────────────────────────────────────────────────────────────

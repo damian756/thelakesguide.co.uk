@@ -13,12 +13,12 @@ const dotenv = require("dotenv");
 dotenv.config({ path: ".env.local" });
 
 import { PrismaClient } from "@prisma/client";
-import { PrismaNeon } from "@prisma/adapter-neon";
+import { prismaAdapter } from "./prisma-adapter.mjs";
 
 const API_KEY = process.env.GOOGLE_PLACES_API_KEY;
 if (!API_KEY) { console.error("GOOGLE_PLACES_API_KEY not set"); process.exit(1); }
 
-const adapter = new PrismaNeon({ connectionString: process.env.DATABASE_URL });
+const adapter = prismaAdapter(process.env.DATABASE_URL);
 const prisma = new PrismaClient({ adapter });
 
 // ── Fields to request from Google ─────────────────────────────────────────────

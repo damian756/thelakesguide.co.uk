@@ -1,9 +1,9 @@
 import { PrismaClient } from "@prisma/client";
-import { PrismaNeon } from "@prisma/adapter-neon";
+import { prismaAdapter } from "./prisma-adapter.mjs";
 import dotenv from "dotenv";
 dotenv.config({ path: ".env.local" });
 
-const adapter = new PrismaNeon({ connectionString: process.env.DATABASE_URL });
+const adapter = prismaAdapter(process.env.DATABASE_URL);
 const prisma = new PrismaClient({ adapter });
 
 const API_KEY = process.env.GOOGLE_PLACES_API_KEY;

@@ -11,7 +11,8 @@
     "db:seed": "npx prisma db seed",
     "db:push": "npx prisma db push",
     "postinstall": "prisma generate",
-    "import-businesses": "tsx scripts/import-businesses.ts"
+    "import-businesses": "tsx scripts/import-businesses.ts",
+    "test:db": "node --test tests/db-driver.test.mjs"
   },
   "prisma": {
     "seed": "npx tsx prisma/seed.ts"
@@ -20,12 +21,13 @@
     "@hookform/resolvers": "^5.2.2",
     "@neondatabase/serverless": "^1.1.0",
     "@prisma/adapter-neon": "^7.10.1",
-    "@prisma/adapter-pg": "^7.8.0",
+    "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "@stripe/stripe-js": "^8.7.0",
     "@types/leaflet": "^1.9.21",
     "@vercel/analytics": "^1.6.1",
     "@vercel/blob": "^2.3.3",
+    "@vercel/functions": "^3.12.2",
     "bcryptjs": "^3.0.3",
     "clsx": "^2.1.1",
     "csv-parse": "^6.2.1",
@@ -34,7 +36,7 @@
     "lucide-react": "^0.574.0",
     "next": "16.4.6",
     "next-auth": "^4.24.14",
-    "pg": "^8.20.0",
+    "pg": "^8.23.1",
     "prisma": "^7.10.1",
     "react": "19.2.6",
     "react-dom": "19.2.6",

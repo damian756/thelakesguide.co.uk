@@ -3,8 +3,8 @@ const require = createRequire(import.meta.url);
 const dotenv = require("dotenv");
 dotenv.config({ path: ".env.local" });
 import { PrismaClient } from "@prisma/client";
-import { PrismaNeon } from "@prisma/adapter-neon";
-const adapter = new PrismaNeon({ connectionString: process.env.DATABASE_URL });
+import { prismaAdapter } from "./prisma-adapter.mjs";
+const adapter = prismaAdapter(process.env.DATABASE_URL);
 const prisma = new PrismaClient({ adapter });
 
 // Show all pub/bar names + addresses to spot dog-friendly candidates
