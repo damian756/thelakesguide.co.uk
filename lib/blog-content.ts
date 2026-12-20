@@ -450,4 +450,66 @@ export const BLOG_CONTENT: Record<string, ContentBlock[]> = {
     { type: "cta", text: "Ideas for days out, most of them reachable by bus or boat.", href: "/things-to-do", label: "Things to do in the Lake District →" },
   ],
 
+  // ─────────────────────────────────────────────────────────────────────────────
+  // Sources (fetched 20 Dec 2026): docs/posts-2026-12/SOURCES.md.
+  "aira-force": [
+    { type: "p", text: "Aira Force is a waterfall on Aira Beck, close to the shore of Ullswater, looked after by the National Trust. The Trust describes it as an 18th-century pleasure ground with a 65-foot waterfall and woodland trails. This is how to visit: parking, the walks, the bus, the café and dogs. The details come from the National Trust, the Ullswater 'Steamers', the National Park and Cumberland Council's bus timetable, checked in December 2026." },
+    { type: "h2", text: "The waterfall" },
+    { type: "p", text: "At the main fall, Aira Beck drops 65 feet past ferns and rocks. The woods around it are home to red squirrels, and the Trust picks out the site's champion trees. Aira Force was the backdrop for William Wordsworth's poem 'Somnambulist'." },
+    { type: "p", text: "Much of the site is steep and rugged. The Trust says the waterfall cannot be reached by wheelchair or pushchair." },
+    { type: "h2", text: "Parking" },
+    { type: "p", text: "The National Trust runs four car parks here. Its charges for non-members:" },
+    { type: "ul", items: [
+      "Aira Force car park (CA11 0JS), the main one: £7 for 2 hours, £8.50 for 4 hours, £10 all day.",
+      "Glencoyne Bay (CA11 0NQ), Park Brow and High Cascades (both CA11 0JY): £6 for 2 hours, £8 for 4 hours, £9.50 all day.",
+    ]},
+    { type: "p", text: "Pay with cash at the machine or with the JustPark app. National Trust members park free but need to register. The car parks and the countryside are open from dawn to dusk." },
+    { type: "h2", text: "Trails from the car park" },
+    { type: "p", text: "Among its trails, the Trust lists three named after Aira Force:" },
+    { type: "ul", items: [
+      "Aira Force to Glencoyne: a linear trail of 1.2 miles, past veteran trees, with views of the fells beyond Ullswater.",
+      "Aira Force and Gowbarrow Park: a circular walk of 4.5 miles. Gowbarrow Park was once home to a large deer herd, and old shooting boxes and stalkers' huts can still be seen. The Trust says the summit of Gowbarrow gives panoramic views over Ullswater.",
+      "Aira Force Glencoyne Farm: 3 miles.",
+    ]},
+    { type: "h2", text: "Walking in from Glenridding" },
+    { type: "p", text: "You do not have to drive. A low-level, off-road footpath runs to Aira Force from Glenridding, 3 miles away, and from Glencoyne Bay, 1.5 miles away. The Trust also gives access to the Ullswater shore at Aira Green and Glencoyne Bay." },
+    { type: "h2", text: "By bus or boat" },
+    { type: "p", text: "The 508 bus from Penrith stops on the A592 at Aira Force, and the National Trust gives the journey as about 30 minutes. Check the day's times before you set off: the buses are covered in [the Lake District without a car](/blog/lake-district-without-a-car)." },
+    { type: "p", text: "The Ullswater 'Steamers' have a pier at Aira Force, but the company says it is not operational at present. The boats still call at Glenridding, Howtown and Pooley Bridge, so you can take a boat to Glenridding and walk the 3 miles from there. The piers and the lakeshore walk are in [Ullswater by boat](/blog/ullswater-by-boat)." },
+    { type: "h2", text: "Café, toilets and dogs" },
+    { type: "ul", items: [
+      "The café serves hot drinks, snacks and ice cream, with seats indoors and outside. In December 2026 the Trust listed it as open from 10am to 4pm. Check the day's hours on the Trust's page.",
+      "A small toilet block in the main car park includes an accessible toilet. The next nearest public toilets are in Glenridding, 3 miles south on the A592.",
+      "Dogs are welcome on a lead, and must stay on it for the whole visit because of the wildlife and livestock. There are water bowls around the car park and café.",
+      "There are accessible parking spaces, and one manual wheelchair can be borrowed from the Welcome Building, which also has a second-hand bookshop.",
+    ]},
+    { type: "callout", text: "The National Park warns that the deep valleys get dark before sunset. The car parks are open dawn to dusk, so on a winter afternoon set off early and be back at the car while it is still light." },
+    { type: "cta", text: "More walks for a short winter day.", href: "/lake-district-walks", label: "Lake District walks →" },
+  ],
+
+  // ─────────────────────────────────────────────────────────────────────────────
+  // Sources (fetched 20 Dec 2026): docs/posts-2026-12/SOURCES.md.
+  "castlerigg-stone-circle": [
+    { type: "p", text: "Castlerigg is a ring of 38 standing stones just outside Keswick, with Helvellyn and High Seat behind it. English Heritage, which looks after the circle with the National Trust, says it was probably built about 4,500 years ago, in the late Neolithic period. It is free to visit at any reasonable time in daylight. The details come from English Heritage, the National Park and the US Naval Observatory, checked in December 2026." },
+    { type: "h2", text: "The stones" },
+    { type: "p", text: "The stones are between 1 and 2.3 metres tall, and English Heritage says the largest may weigh 16 tons. There may once have been 50 or more. The ring is not a perfect circle: it measures 30 to 33 metres across. A wide gap on the north side seems to be an original entrance, and two low mounds lie just inside it." },
+    { type: "p", text: "Inside the ring is a rectangle of ten stones, about 7 metres by 3, known as the Sanctuary. Early archaeologists thought it might be a burial chamber. More recent analysis suggests a medieval shepherd's cottage or a sheep pen. The last dig was in 1882, when a trench was cut inside the Sanctuary, and nothing was found." },
+    { type: "h2", text: "Midwinter at Castlerigg" },
+    { type: "p", text: "English Heritage says the circle is most likely to have been linked to midwinter sunrise. The largest stone stands edgeways to the curve of the ring, and a second large stone, now fallen, may once have formed a pair with it." },
+    { type: "p", text: "Around midwinter the days are short. For 21 December, the US Naval Observatory's tables give sunrise at Castlerigg at about 8.33am and sunset at about 3.48pm. The site is open in daylight hours, so on a winter afternoon go early. There is more on short days and winter weather in [the Lake District in winter](/blog/lake-district-in-winter)." },
+    { type: "h2", text: "Getting there" },
+    { type: "p", text: "The address is Castle Lane, Underskiddaw, Keswick, CA12 4RN. English Heritage says the walk from the centre of Keswick takes about 30 minutes, and the National Park gives it as 1.5 miles. Parking at the site is limited, and English Heritage asks visitors to think about public transport. Buses to Keswick are covered in [the Lake District without a car](/blog/lake-district-without-a-car)." },
+    { type: "h2", text: "Before you go" },
+    { type: "ul", items: [
+      "Entry is free, and the circle is open at any reasonable time during daylight hours.",
+      "The ground is uneven, and English Heritage warns that it can be muddy and slippery after wet weather. Take extra care moving through and around the stones.",
+      "Dogs on leads are welcome. The field is grazed by sheep.",
+      "Smoking, vaping, barbecues and naked flames are not allowed.",
+    ]},
+    { type: "h2", text: "Early visitors" },
+    { type: "p", text: "William Stukeley visited in 1725. Samuel Taylor Coleridge came in November 1799 and wrote that \"The Keswickians have been playing Tricks with the stones.\" In 1883 Castlerigg became one of the first ancient monuments taken into state care. About thirty years later, Hardwicke Rawnsley, one of the founders of the National Trust, raised enough in donations to buy the whole field." },
+    { type: "callout", text: "Castlerigg makes a short outing from Keswick on a winter day when the tops are in cloud. Check the forecast, wear boots for the wet grass, and leave the stones as you found them." },
+    { type: "cta", text: "More on Keswick: Derwentwater, the walks and getting there.", href: "/keswick", label: "Keswick guide →" },
+  ],
+
 };

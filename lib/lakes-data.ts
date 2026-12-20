@@ -161,6 +161,31 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   // ── Lakes Guide Editorial Posts ────────────────────────────────────────────
+  // New posts, 20 Dec 2026 (sources: docs/posts-2026-12/SOURCES.md).
+  {
+    slug: "aira-force",
+    title: "Aira Force: Walks, Parking and Buses",
+    excerpt: "The National Trust waterfall on Ullswater: the 65-foot fall, the car parks and their charges, the trails to Glencoyne and Gowbarrow, the 508 bus, the café, toilets and dogs.",
+    categorySlug: "walks",
+    image: "/images/illustrations/post-autumn-woodland-2400.webp",
+    imageAlt: "Illustration of autumn woodland in copper and gold, with a leafy path and a beck with stepping stones",
+    date: "20 Dec 2026",
+    metaTitle: "Aira Force Waterfall: Walks, Parking and Buses",
+    metaDescription: "Aira Force on Ullswater: the 65-foot waterfall, National Trust car parks and charges, trails to Glencoyne and Gowbarrow, the 508 bus, café, toilets and dogs.",
+    author: "damian",
+  },
+  {
+    slug: "castlerigg-stone-circle",
+    title: "Castlerigg Stone Circle near Keswick",
+    excerpt: "A ring of 38 standing stones outside Keswick, free to visit in daylight. The stones and the Sanctuary, the likely link to midwinter sunrise, the walk from town, parking and dogs.",
+    categorySlug: "activities",
+    image: "/images/illustrations/post-fell-walk-2400.webp",
+    imageAlt: "Illustration of a stone path climbing a grassy fellside to a summit cairn, with a lake and ridges beyond",
+    date: "20 Dec 2026",
+    metaTitle: "Castlerigg Stone Circle: Walk, Parking and History",
+    metaDescription: "Castlerigg Stone Circle near Keswick: 38 standing stones, free in daylight hours. The walk from town, parking, dogs, midwinter sunrise and the circle's history.",
+    author: "damian",
+  },
   {
     slug: "lake-district-in-winter",
     title: "The Lake District in Winter: What to Expect from December to February",
