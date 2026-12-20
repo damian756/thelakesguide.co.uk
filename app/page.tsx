@@ -294,10 +294,10 @@ export default async function Home() {
                       <h3 className="font-display font-bold text-[#14231C] text-xl leading-snug mb-3 group-hover:text-[#C4782A] transition-colors line-clamp-2">
                         {featPost.title}
                       </h3>
-                      <p className="text-gray-400 text-sm leading-relaxed line-clamp-2 flex-1 mb-4">
+                      <p className="text-gray-400 text-sm leading-relaxed line-clamp-2 mb-4">
                         {featPost.excerpt}
                       </p>
-                      <span className="text-[#C4782A] text-sm font-semibold group-hover:translate-x-0.5 transition-transform inline-block">
+                      <span className="mt-auto text-[#C4782A] text-sm font-semibold group-hover:translate-x-0.5 transition-transform inline-block">
                         Read more →
                       </span>
                     </div>

@@ -279,8 +279,9 @@ export default function BlogClient({ posts, categories }: Props) {
                     <h2 className="font-display font-bold text-[#14231C] text-lg leading-snug mb-2 group-hover:text-[#C4782A] transition-colors line-clamp-2">
                       {post.title}
                     </h2>
-                    <p className="text-gray-500 text-sm leading-relaxed line-clamp-2 flex-1">{post.excerpt}</p>
-                    <span className="mt-4 text-[#C4782A] text-sm font-semibold group-hover:translate-x-1 transition-transform inline-block">
+                    {/* No flex-1 on the clamped line: a taller neighbour stretched it and showed part of a third line (20 Dec 2026). */}
+                    <p className="text-gray-500 text-sm leading-relaxed line-clamp-2">{post.excerpt}</p>
+                    <span className="mt-auto pt-4 text-[#C4782A] text-sm font-semibold group-hover:translate-x-1 transition-transform inline-block">
                       Read more →
                     </span>
                   </div>

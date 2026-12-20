@@ -23,6 +23,9 @@ function parsePostDate(dateStr: string): Date {
   return isNaN(d.getTime()) ? new Date("2026-02-01") : d;
 }
 
+// The blog index changes whenever a post is added or updated: its date is the newest post's, read from BLOG_POSTS.
+const BLOG_INDEX_UPDATED = new Date(Math.max(...BLOG_POSTS.map((p) => parsePostDate(p.updated ?? p.date).getTime())));
+
 // The day each page last changed (from git). Update the date when a page's content changes;
 // never use "now", which would tell search engines every page changed on every request.
 const D = {
@@ -34,7 +37,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages: MetadataRoute.Sitemap = [
     { url: BASE,                           lastModified: D.nov11,  changeFrequency: "weekly",   priority: 1.0 },
     { url: `${BASE}/events`,               lastModified: D.nov11,  changeFrequency: "daily",    priority: 0.9 },
-    { url: `${BASE}/blog`,                 lastModified: D.nov11,  changeFrequency: "weekly",   priority: 0.9 },
+    { url: `${BASE}/blog`,                 lastModified: BLOG_INDEX_UPDATED,  changeFrequency: "weekly",   priority: 0.9 },
     { url: `${BASE}/things-to-do`,         lastModified: D.nov11,  changeFrequency: "monthly",  priority: 0.95 },
     { url: `${BASE}/claim-listing`,        lastModified: D.nov11,  changeFrequency: "monthly",  priority: 0.8  },
     { url: `${BASE}/advertise`,            lastModified: D.nov11,  changeFrequency: "monthly",  priority: 0.75 },
